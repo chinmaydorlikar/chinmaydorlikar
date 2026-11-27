@@ -1,3 +1,1 @@
-- Hi, I’m Chinmay
-- I’m interested in anything and everything around product and desing.
-- Do reach out to me on LinkedIn via https://www.linkedin.com/in/chinmaydorlikar/
+
